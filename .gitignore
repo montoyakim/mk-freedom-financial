@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+backend/data/
+*.sqlite
+.DS_Store
+Thumbs.db
+*.log
